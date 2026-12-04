@@ -61,7 +61,5 @@ O personagem foi desenvolvido no estilo **Thumbnail (silhueta)**, com elementos 
 
 1. **Sprite sheets** dos oito movimentos do personagem.
 2. **GIFs animados** de cada ação.
-3. **Arquivos originais** de cada animação no formato do Krita (.kra).
-4. **Estilo gráfico** Thumbnail – silhueta.
-5. **Implementação** dos estados de animação na Unity 6.
-6. **Repositório no GitHub** com a documentação e os arquivos do projeto.
+3. **Estilo gráfico** Thumbnail (silhueta).
+4. **Repositório no GitHub** com a documentação e os arquivos do projeto.
